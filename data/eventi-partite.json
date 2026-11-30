@@ -6844,6 +6844,577 @@
         }
       ],
       "eventiStaff": []
+    },
+    {
+      "matchId": "g13-VEN-BOL",
+      "giornata": 13,
+      "casaCodice": "VEN",
+      "trasfertaCodice": "BOL",
+      "casaNome": "Venezia",
+      "trasfertaNome": "Bologna",
+      "golCasa": 0,
+      "golTrasferta": 0,
+      "data": null,
+      "stato": "FINALE",
+      "fonte": "Diretta.it (Tampermonkey, rivisto Admin)",
+      "fonteUrl": "https://www.diretta.it/partita/calcio/bologna-0M9xNN8N/venezia-MkPmVv50/?mid=SARc2lmK",
+      "aggiornatoIl": "2026-11-30T15:39:20.903Z",
+      "eventi": [
+        {
+          "fantacalcioId": "256",
+          "nome": "Juan Jesus",
+          "squadraCodice": "VEN",
+          "ruolo": "DIF",
+          "eventi": {
+            "ammonizioni": 1
+          }
+        },
+        {
+          "fantacalcioId": "4433",
+          "nome": "Zortea",
+          "squadraCodice": "BOL",
+          "ruolo": "DIF",
+          "eventi": {
+            "ammonizioni": 1
+          }
+        },
+        {
+          "fantacalcioId": "7068",
+          "nome": "Vitik",
+          "squadraCodice": "BOL",
+          "ruolo": "DIF",
+          "eventi": {
+            "ammonizioni": 1
+          }
+        },
+        {
+          "fantacalcioId": "6821",
+          "nome": "Hainaut",
+          "squadraCodice": "VEN",
+          "ruolo": "DIF",
+          "eventi": {
+            "ammonizioni": 1
+          }
+        },
+        {
+          "fantacalcioId": "2765",
+          "nome": "Odgaard",
+          "squadraCodice": "BOL",
+          "ruolo": "CEN",
+          "eventi": {
+            "ammonizioni": 1
+          }
+        },
+        {
+          "fantacalcioId": "7449",
+          "nome": "Rrahmani Al.",
+          "squadraCodice": "VEN",
+          "ruolo": "ATT",
+          "eventi": {
+            "ammonizioni": 1
+          }
+        }
+      ],
+      "eventiStaff": []
+    },
+    {
+      "matchId": "g13-FRO-PAR",
+      "giornata": 13,
+      "casaCodice": "FRO",
+      "trasfertaCodice": "PAR",
+      "casaNome": "Frosinone",
+      "trasfertaNome": "Parma",
+      "golCasa": 3,
+      "golTrasferta": 0,
+      "data": null,
+      "stato": "FINALE",
+      "fonte": "Diretta.it (Tampermonkey, rivisto Admin)",
+      "fonteUrl": "https://www.diretta.it/partita/calcio/frosinone-pfo9H1Wp/parma-6DxlaxHN/?mid=IL7NtGKq",
+      "aggiornatoIl": "2026-11-30T15:39:20.903Z",
+      "eventi": [
+        {
+          "fantacalcioId": "6664",
+          "nome": "Delprato",
+          "squadraCodice": "PAR",
+          "ruolo": "DIF",
+          "eventi": {
+            "ammonizioni": 1
+          }
+        },
+        {
+          "fantacalcioId": "4952",
+          "nome": "Monterisi",
+          "squadraCodice": "FRO",
+          "ruolo": "DIF",
+          "eventi": {
+            "ammonizioni": 1
+          }
+        },
+        {
+          "fantacalcioId": "4349",
+          "nome": "Nicolussi Caviglia",
+          "squadraCodice": "PAR",
+          "ruolo": "CEN",
+          "eventi": {
+            "ammonizioni": 1
+          }
+        },
+        {
+          "fantacalcioId": "7612",
+          "nome": "Bobcek",
+          "squadraCodice": "FRO",
+          "ruolo": "ATT",
+          "eventi": {
+            "gol": 3
+          }
+        },
+        {
+          "fantacalcioId": "6917",
+          "nome": "Masini",
+          "squadraCodice": "FRO",
+          "ruolo": "CEN",
+          "eventi": {
+            "assist": 1
+          }
+        },
+        {
+          "fantacalcioId": "7342",
+          "nome": "Elphege",
+          "squadraCodice": "PAR",
+          "ruolo": "ATT",
+          "eventi": {
+            "ammonizioni": 1
+          }
+        },
+        {
+          "fantacalcioId": "5998",
+          "nome": "Zerbin",
+          "squadraCodice": "FRO",
+          "ruolo": "CEN",
+          "eventi": {
+            "assist": 1
+          }
+        }
+      ],
+      "eventiStaff": []
+    },
+    {
+      "matchId": "g13-TOR-LAZ",
+      "giornata": 13,
+      "casaCodice": "TOR",
+      "trasfertaCodice": "LAZ",
+      "casaNome": "Torino",
+      "trasfertaNome": "Lazio",
+      "golCasa": 1,
+      "golTrasferta": 2,
+      "data": null,
+      "stato": "FINALE",
+      "fonte": "Diretta.it (Tampermonkey, rivisto Admin)",
+      "fonteUrl": "https://www.diretta.it/partita/calcio/lazio-URcSl02h/torino-MZFZnvX4/?mid=r9M4t7Q0",
+      "aggiornatoIl": "2026-11-30T15:39:20.903Z",
+      "eventi": [
+        {
+          "fantacalcioId": "7012",
+          "nome": "Provstgaard",
+          "squadraCodice": "LAZ",
+          "ruolo": "DIF",
+          "eventi": {
+            "gol": 1
+          }
+        },
+        {
+          "fantacalcioId": "632",
+          "nome": "Zaccagni",
+          "squadraCodice": "LAZ",
+          "ruolo": "CEN",
+          "eventi": {
+            "assist": 2
+          }
+        },
+        {
+          "fantacalcioId": "6398",
+          "nome": "Isaksen",
+          "squadraCodice": "LAZ",
+          "ruolo": "CEN",
+          "eventi": {
+            "gol": 1
+          }
+        },
+        {
+          "fantacalcioId": "6646",
+          "nome": "Adams C.",
+          "squadraCodice": "TOR",
+          "ruolo": "ATT",
+          "eventi": {
+            "gol": 1
+          }
+        },
+        {
+          "fantacalcioId": "6170",
+          "nome": "Gineitis",
+          "squadraCodice": "TOR",
+          "ruolo": "CEN",
+          "eventi": {
+            "assist": 1
+          }
+        },
+        {
+          "fantacalcioId": "6642",
+          "nome": "Coco",
+          "squadraCodice": "TOR",
+          "ruolo": "DIF",
+          "eventi": {
+            "ammonizioni": 1
+          }
+        }
+      ],
+      "eventiStaff": []
+    },
+    {
+      "matchId": "g13-INT-GEN",
+      "giornata": 13,
+      "casaCodice": "INT",
+      "trasfertaCodice": "GEN",
+      "casaNome": "Inter",
+      "trasfertaNome": "Genoa",
+      "golCasa": 4,
+      "golTrasferta": 0,
+      "data": null,
+      "stato": "FINALE",
+      "fonte": "Diretta.it (Tampermonkey, rivisto Admin)",
+      "fonteUrl": "https://www.diretta.it/partita/calcio/genoa-d0PJxeie/inter-Iw7eKK25/?mid=jZ5Vvfkd",
+      "aggiornatoIl": "2026-11-30T15:39:20.903Z",
+      "eventi": [
+        {
+          "fantacalcioId": "1870",
+          "nome": "Barella",
+          "squadraCodice": "INT",
+          "ruolo": "CEN",
+          "eventi": {
+            "ammonizioni": 1
+          }
+        },
+        {
+          "fantacalcioId": "5877",
+          "nome": "Carlos Augusto",
+          "squadraCodice": "INT",
+          "ruolo": "DIF",
+          "eventi": {
+            "ammonizioni": 1
+          }
+        },
+        {
+          "fantacalcioId": "2764",
+          "nome": "Martinez L.",
+          "squadraCodice": "INT",
+          "ruolo": "ATT",
+          "eventi": {
+            "gol": 1,
+            "assist": 1
+          }
+        },
+        {
+          "fantacalcioId": "4871",
+          "nome": "Thuram",
+          "squadraCodice": "INT",
+          "ruolo": "ATT",
+          "eventi": {
+            "gol": 2
+          }
+        },
+        {
+          "fantacalcioId": "7070",
+          "nome": "Sucic P.",
+          "squadraCodice": "INT",
+          "ruolo": "CEN",
+          "eventi": {
+            "rigoriSegnati": 1
+          }
+        },
+        {
+          "fantacalcioId": "6660",
+          "nome": "Marcandalli",
+          "squadraCodice": "GEN",
+          "ruolo": "DIF",
+          "eventi": {
+            "ammonizioni": 1
+          }
+        }
+      ],
+      "eventiStaff": []
+    },
+    {
+      "matchId": "g13-UDI-FIO",
+      "giornata": 13,
+      "casaCodice": "UDI",
+      "trasfertaCodice": "FIO",
+      "casaNome": "Udinese",
+      "trasfertaNome": "Fiorentina",
+      "golCasa": 1,
+      "golTrasferta": 0,
+      "data": null,
+      "stato": "FINALE",
+      "fonte": "Diretta.it (Tampermonkey, rivisto Admin)",
+      "fonteUrl": "https://www.diretta.it/partita/calcio/fiorentina-Q3A3IbXH/udinese-rXw8YKDE/?mid=zHvCvoeD",
+      "aggiornatoIl": "2026-11-30T15:39:20.903Z",
+      "eventi": [
+        {
+          "fantacalcioId": "5850",
+          "nome": "Lovric",
+          "squadraCodice": "UDI",
+          "ruolo": "CEN",
+          "eventi": {
+            "gol": 1
+          }
+        },
+        {
+          "fantacalcioId": "2766",
+          "nome": "Zaniolo",
+          "squadraCodice": "UDI",
+          "ruolo": "CEN",
+          "eventi": {
+            "assist": 1
+          }
+        },
+        {
+          "fantacalcioId": "4378",
+          "nome": "Ranieri L.",
+          "squadraCodice": "FIO",
+          "ruolo": "DIF",
+          "eventi": {
+            "ammonizioni": 1
+          }
+        },
+        {
+          "fantacalcioId": "6684",
+          "nome": "Ekkelenkamp",
+          "squadraCodice": "UDI",
+          "ruolo": "CEN",
+          "eventi": {
+            "ammonizioni": 1
+          }
+        },
+        {
+          "fantacalcioId": "6294",
+          "nome": "Ndour",
+          "squadraCodice": "FIO",
+          "ruolo": "CEN",
+          "eventi": {
+            "ammonizioni": 1
+          }
+        }
+      ],
+      "eventiStaff": []
+    },
+    {
+      "matchId": "g13-SAS-NAP",
+      "giornata": 13,
+      "casaCodice": "SAS",
+      "trasfertaCodice": "NAP",
+      "casaNome": "Sassuolo",
+      "trasfertaNome": "Napoli",
+      "golCasa": 0,
+      "golTrasferta": 0,
+      "data": null,
+      "stato": "FINALE",
+      "fonte": "Diretta.it (Tampermonkey, rivisto Admin)",
+      "fonteUrl": "https://www.diretta.it/partita/calcio/napoli-69Dxbc61/sassuolo-QDdvI0zl/?mid=zqJdrTel",
+      "aggiornatoIl": "2026-11-30T15:39:20.903Z",
+      "eventi": [
+        {
+          "fantacalcioId": "6672",
+          "nome": "Idzes",
+          "squadraCodice": "SAS",
+          "ruolo": "DIF",
+          "eventi": {
+            "ammonizioni": 1
+          }
+        },
+        {
+          "fantacalcioId": "2528",
+          "nome": "Matic",
+          "squadraCodice": "SAS",
+          "ruolo": "CEN",
+          "eventi": {
+            "ammonizioni": 1
+          }
+        },
+        {
+          "fantacalcioId": "6831",
+          "nome": "Neres",
+          "squadraCodice": "NAP",
+          "ruolo": "ATT",
+          "eventi": {
+            "ammonizioni": 1
+          }
+        }
+      ],
+      "eventiStaff": []
+    },
+    {
+      "matchId": "g13-ROM-MON",
+      "giornata": 13,
+      "casaCodice": "ROM",
+      "trasfertaCodice": "MON",
+      "casaNome": "Roma",
+      "trasfertaNome": "Monza",
+      "golCasa": 4,
+      "golTrasferta": 0,
+      "data": null,
+      "stato": "FINALE",
+      "fonte": "Diretta.it (Tampermonkey, rivisto Admin)",
+      "fonteUrl": "https://www.diretta.it/partita/calcio/as-roma-zVqqL0ma/monza-4YSMlwj7/?mid=4ddP0yCF",
+      "aggiornatoIl": "2026-11-30T15:39:20.903Z",
+      "eventi": [
+        {
+          "fantacalcioId": "5585",
+          "nome": "Malen",
+          "squadraCodice": "ROM",
+          "ruolo": "ATT",
+          "eventi": {
+            "gol": 1,
+            "assist": 1
+          }
+        },
+        {
+          "fantacalcioId": "7556",
+          "nome": "Mora",
+          "squadraCodice": "ROM",
+          "ruolo": "CEN",
+          "eventi": {
+            "assist": 1
+          }
+        },
+        {
+          "fantacalcioId": "5734",
+          "nome": "Soulè",
+          "squadraCodice": "ROM",
+          "ruolo": "ATT",
+          "eventi": {
+            "gol": 1,
+            "rigoriSegnati": 1
+          }
+        },
+        {
+          "fantacalcioId": "5589",
+          "nome": "Konè M.",
+          "squadraCodice": "ROM",
+          "ruolo": "CEN",
+          "eventi": {
+            "assist": 1
+          }
+        },
+        {
+          "fantacalcioId": "4925",
+          "nome": "Carboni A.",
+          "squadraCodice": "MON",
+          "ruolo": "DIF",
+          "eventi": {
+            "ammonizioni": 1
+          }
+        },
+        {
+          "fantacalcioId": "4705",
+          "nome": "Balerdi",
+          "squadraCodice": "ROM",
+          "ruolo": "DIF",
+          "eventi": {
+            "ammonizioni": 1
+          }
+        },
+        {
+          "fantacalcioId": "6572",
+          "nome": "Castro S.",
+          "squadraCodice": "ROM",
+          "ruolo": "ATT",
+          "eventi": {
+            "gol": 1
+          }
+        },
+        {
+          "fantacalcioId": "6631",
+          "nome": "Ghilardi",
+          "squadraCodice": "ROM",
+          "ruolo": "DIF",
+          "eventi": {
+            "assist": 1
+          }
+        },
+        {
+          "fantacalcioId": "6190",
+          "nome": "Pisilli",
+          "squadraCodice": "ROM",
+          "ruolo": "CEN",
+          "eventi": {
+            "ammonizioni": 1
+          }
+        }
+      ],
+      "eventiStaff": []
+    },
+    {
+      "matchId": "g13-COM-JUV",
+      "giornata": 13,
+      "casaCodice": "COM",
+      "trasfertaCodice": "JUV",
+      "casaNome": "Como",
+      "trasfertaNome": "Juventus",
+      "golCasa": 3,
+      "golTrasferta": 0,
+      "data": null,
+      "stato": "FINALE",
+      "fonte": "Diretta.it (Tampermonkey, rivisto Admin)",
+      "fonteUrl": "https://www.diretta.it/partita/calcio/como-ttyLthOA/juventus-C06aJvIB/?mid=nwHinxcM",
+      "aggiornatoIl": "2026-11-30T15:39:20.903Z",
+      "eventi": [
+        {
+          "fantacalcioId": "5951",
+          "nome": "Kolo Muani",
+          "squadraCodice": "JUV",
+          "ruolo": "ATT",
+          "eventi": {
+            "espulsioni": 1
+          }
+        },
+        {
+          "fantacalcioId": "6867",
+          "nome": "Valle",
+          "squadraCodice": "COM",
+          "ruolo": "DIF",
+          "eventi": {
+            "ammonizioni": 1
+          }
+        },
+        {
+          "fantacalcioId": "5559",
+          "nome": "Da Cunha",
+          "squadraCodice": "COM",
+          "ruolo": "CEN",
+          "eventi": {
+            "ammonizioni": 1
+          }
+        },
+        {
+          "fantacalcioId": "6875",
+          "nome": "Paz N.",
+          "squadraCodice": "COM",
+          "ruolo": "CEN",
+          "eventi": {
+            "gol": 1,
+            "assist": 1
+          }
+        },
+        {
+          "fantacalcioId": "7017",
+          "nome": "Douvikas",
+          "squadraCodice": "COM",
+          "ruolo": "ATT",
+          "eventi": {
+            "gol": 2
+          }
+        }
+      ],
+      "eventiStaff": []
     }
   ]
 }
