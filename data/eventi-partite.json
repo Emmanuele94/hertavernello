@@ -7415,6 +7415,150 @@
         }
       ],
       "eventiStaff": []
+    },
+    {
+      "matchId": "g13-LEC-ATA",
+      "giornata": 13,
+      "casaCodice": "LEC",
+      "trasfertaCodice": "ATA",
+      "casaNome": "Lecce",
+      "trasfertaNome": "Atalanta",
+      "golCasa": 1,
+      "golTrasferta": 2,
+      "data": null,
+      "stato": "FINALE",
+      "fonte": "Diretta.it (Tampermonkey, rivisto Admin)",
+      "fonteUrl": "https://www.diretta.it/partita/calcio/atalanta-8C9JjMXu/lecce-G8lYsMgU/?mid=dWhH2cs3",
+      "aggiornatoIl": "2026-12-02T11:54:15.060Z",
+      "eventi": [
+        {
+          "fantacalcioId": "6435",
+          "nome": "Krstovic",
+          "squadraCodice": "ATA",
+          "ruolo": "ATT",
+          "eventi": {
+            "gol": 1
+          }
+        },
+        {
+          "fantacalcioId": "5422",
+          "nome": "Zalewski",
+          "squadraCodice": "ATA",
+          "ruolo": "CEN",
+          "eventi": {
+            "assist": 2
+          }
+        },
+        {
+          "fantacalcioId": "4479",
+          "nome": "Elmas",
+          "squadraCodice": "ATA",
+          "ruolo": "CEN",
+          "eventi": {
+            "gol": 1
+          }
+        },
+        {
+          "fantacalcioId": "6015",
+          "nome": "Berisha M.",
+          "squadraCodice": "LEC",
+          "ruolo": "CEN",
+          "eventi": {
+            "gol": 1
+          }
+        },
+        {
+          "fantacalcioId": "1850",
+          "nome": "Kessiè",
+          "squadraCodice": "ATA",
+          "ruolo": "CEN",
+          "eventi": {
+            "rigoriSbagliati": 1
+          }
+        },
+        {
+          "fantacalcioId": "4364",
+          "nome": "Gaetano",
+          "squadraCodice": "ATA",
+          "ruolo": "CEN",
+          "eventi": {
+            "ammonizioni": 1
+          }
+        },
+        {
+          "fantacalcioId": "7619",
+          "nome": "Monteiro J.",
+          "squadraCodice": "LEC",
+          "ruolo": "CEN",
+          "eventi": {
+            "ammonizioni": 1
+          }
+        },
+        {
+          "fantacalcioId": "6990",
+          "nome": "Veiga D.",
+          "squadraCodice": "LEC",
+          "ruolo": "DIF",
+          "eventi": {
+            "ammonizioni": 1
+          }
+        },
+        {
+          "fantacalcioId": "6632",
+          "nome": "Gaspar K.",
+          "squadraCodice": "LEC",
+          "ruolo": "DIF",
+          "eventi": {
+            "ammonizioni": 1
+          }
+        }
+      ],
+      "eventiStaff": []
+    },
+    {
+      "matchId": "g13-CAG-MIL",
+      "giornata": 13,
+      "casaCodice": "CAG",
+      "trasfertaCodice": "MIL",
+      "casaNome": "Cagliari",
+      "trasfertaNome": "Milan",
+      "golCasa": 0,
+      "golTrasferta": 1,
+      "data": null,
+      "stato": "FINALE",
+      "fonte": "Diretta.it (Tampermonkey, rivisto Admin)",
+      "fonteUrl": "https://www.diretta.it/partita/calcio/ac-milan-8Sa8HInO/cagliari-SCGVmKHb/?mid=vDDqlbS9",
+      "aggiornatoIl": "2026-12-02T11:54:15.060Z",
+      "eventi": [
+        {
+          "fantacalcioId": "2379",
+          "nome": "Rabiot",
+          "squadraCodice": "MIL",
+          "ruolo": "CEN",
+          "eventi": {
+            "gol": 1
+          }
+        },
+        {
+          "fantacalcioId": "4896",
+          "nome": "Maldini",
+          "squadraCodice": "CAG",
+          "ruolo": "ATT",
+          "eventi": {
+            "ammonizioni": 1
+          }
+        },
+        {
+          "fantacalcioId": "6372",
+          "nome": "Moreira",
+          "squadraCodice": "MIL",
+          "ruolo": "CEN",
+          "eventi": {
+            "ammonizioni": 1
+          }
+        }
+      ],
+      "eventiStaff": []
     }
   ]
 }
