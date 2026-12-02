@@ -13,17 +13,35 @@ Frontend statico, gratuito e ospitato su **GitHub Pages**, con alcuni servizi di
 ### 🏠 Home
 
 - **⏱️ Countdown asta** — mostra il conto alla rovescia per l'asta iniziale e, se configurata, anche per l'asta di riparazione. Una volta passata la data, resta indicato quando è stata fatta.
-- **⚔️ Chi gioca contro chi** — usa il calendario della fantalega come riferimento: se la lega inizia più avanti rispetto alla Serie A, mostra già in anteprima la prima giornata fantasy configurata invece di restare bloccato sulle giornate precedenti.
+- **⚔️ Chi gioca contro chi** — usa il calendario della fantalega come riferimento: mostra gli scontri della giornata corrente usando il calendario salvato, senza ripescare automaticamente la precedente; le giornate storiche restano nell’Archivio.
 - Le **10 partite reali di Serie A** vengono mostrate in schede compatte, inizialmente chiuse ed espandibili singolarmente; se ne possono tenere aperte più di una contemporaneamente.
 - **👤 Scegli la tua squadra** — filtro rapido per mostrare solo gli scontri fantasy che coinvolgono una determinata fantasquadra; con **Tutte le squadre** si torna alla panoramica completa.
 - Dentro ogni partita reale vengono mostrati gli **scontri fantasy coinvolti** con i giocatori delle due rose che scendono in campo.
 - **📸 Condivisione scontro** — ogni singolo scontro fantasy può essere trasformato in immagine: su desktop si può copiare negli appunti o scaricare in PNG; su mobile, quando supportato, si apre direttamente il menu di condivisione del telefono (WhatsApp, Telegram, ecc.).
 - **🔥 Highlights della settimana** — punteggio più alto, strisce, curiosità e altri dati generati automaticamente dai risultati caricati.
 - **🏆 Classifica della lega** — vittorie, pareggi, sconfitte e punti calcolati automaticamente dai risultati settimanali.
-- **Classifica generale previsioni · Classifica Serie A · Top marcatori** — con stemmi più leggibili, foto giocatori, nazionalità, gol e assist.
+- **Classifica generale previsioni · Classifica Serie A · Marcatori** — con stemmi, foto, nazionalità, gol e assist. Sotto il nome del marcatore compaiono la fantasquadra di appartenenza e la squadra reale (oppure *Svincolato* se non è assegnato). La classifica marcatori dipende dai dati disponibili dall’API.
 - Tutte le principali sezioni sono **espandibili/comprimibili**.
 - Aggiornamento dati **dinamico**: più frequente quando ci sono partite in corso, più rilassato nei giorni senza gare.
 - Layout responsive: su monitor grandi la Home sfrutta meglio lo spazio disponibile, mentre su tablet e smartphone si ricompone senza scroll orizzontali inutili.
+
+---
+
+### 🏆 Winter Kebab Cup
+
+La Coppa è **distinta dal campionato** e viene mostrata accanto alla classifica della lega nella Home.
+
+- **12 fantasquadre in quattro gironi (A, B, C, D)** da tre squadre; sei giornate di Coppa, dalla **6ª alla 12ª giornata di Serie A**, esclusa la 9ª.
+- Classifiche dei gironi aggiornate automaticamente da `data/coppa.json`: punti (3 per vittoria, 1 per pareggio), gare, gol fatti e subiti.
+- Ordinamento: punti, somma dei punti fantacalcio, gol fatti, differenza reti, gol subiti, classifica avulsa in caso di ulteriore parità.
+- **Le prime due per girone passano ai quarti**. Gli abbinamenti sono riportati esplicitamente nei dati della Coppa e possono essere corretti nell’Admin; non vengono inventati dal tabellone.
+- **Quarti di finale**: 4 confronti, andata e ritorno alla **14ª e 15ª di Serie A**, come indicato nel calendario della competizione.
+- **Semifinali**: 2 confronti di andata e ritorno; gli incroci sono **vincente Q1 – vincente Q2** e **vincente Q3 – vincente Q4**. Le giornate Serie A vanno impostate quando confermate.
+- **Finale**: partita secca tra le vincenti delle semifinali, con giornata Serie A configurabile.
+- Per gli scontri a eliminazione, il sistema calcola **gol complessivi** e, in caso di parità e dati completi, **somma dei punti fantacalcio**. Se serve un ulteriore criterio (supplementari, rigori o gol fuori casa), l’Admin indica **esplicitamente** vincitrice e criterio; il sito non inventa il verdetto.
+- La fase successiva mostra automaticamente le squadre qualificate **solo quando il turno precedente ha un risultato definitivo**. Gli incontri futuri rimangono senza punteggi. La Home presenta il tabellone con risultati, aggregati e qualificati; una volta disputata la finale, evidenzia la vincitrice della Coppa.
+
+I dati iniziali dei quarti sono quelli comunicati dall'organizzazione della Coppa: THURAMINATOR–RealMigrazione, The Avengers–Pabliti FC, Fulmicotone–Napoles95, ADP10–Genereal Madrid. **Nessun risultato dei quarti, delle semifinali o della finale è precaricato.**
 
 ---
 
@@ -156,6 +174,7 @@ Le funzioni sono raggruppate in aree come:
 - **👥 Rose & Giocatori**
 - **🔄 Mercato & Scambi**
 - **📅 Calendario & Risultati**
+- **🏆 Coppa**
 - **📊 Contenuti**
 - **💡 Bug & Consigli**
 - aree dedicate a grafica/icone e altre funzioni già esistenti
@@ -202,6 +221,18 @@ La navigazione rapida numerata apre la scheda corretta e fa scroll morbido fino 
 - Il salvataggio viene bloccato se una squadra compare due volte nella stessa giornata.
 - La lista delle giornate salvate è contenuta in un box con **scroll interno**, così l'Admin non diventa infinito quando il calendario è completo.
 - **Aggiorna risultati** — caricamento dei risultati della giornata tramite i flussi già previsti dal sito, con controllo prima del salvataggio; da qui derivano classifica, badge e highlights.
+
+### 🏆 Gestione Coppa (Admin)
+
+- Sezione **Coppa** dedicata nella navigazione Admin, con i sei turni dei gironi già importati.
+- Risultati e punti fantacalcio modificabili per ogni incontro dei gironi.
+- **Quarti, semifinali e finale sempre accessibili** dall’Admin, anche prima che siano noti i qualificati.
+- Configurazione dei partecipanti ai confronti, delle giornate di Serie A, dei gol e dei punti fantacalcio per ogni gara.
+- Qualificazioni calcolate automaticamente; è possibile inserire manualmente i partecipanti quando l’esito del turno precedente non è ancora disponibile. Quando l’esito è noto, prevale il risultato effettivo.
+- Controlli su input parziali, squadre duplicate nello stesso incontro, valori negativi o non validi e qualificazioni incoerenti.
+- In caso di parità dopo gol complessivi e punti fantacalcio, selezione esplicita di vincitrice e criterio di spareggio.
+- **Ricalcola anteprima**: verifica la progressione prima del salvataggio, senza pubblicare i dati.
+- Un unico tasto **Salva Coppa su GitHub** aggiorna `data/coppa.json`, senza modificare calendario e risultati del campionato.
 
 ### 📝 Pagelle, previsioni e contenuti
 
@@ -309,13 +340,35 @@ I file più importanti includono:
 - `data/giocatori.json` — database giocatori, foto, nazionalità e ID
 - `data/calendario.json` — calendario della fantalega
 - `data/risultati.json` — risultati
+- `data/eventi-partite.json` — eventi reali delle partite di Serie A, separati dai risultati fantasy
+- `data/coppa.json` — gironi, calendario, risultati, quarti, semifinali e finale della Winter Kebab Cup
 - `data/pagelle.json` — pagelle dell'asta
 - `data/previsioni.json` — previsioni Serie A
 - `data/mercato.json` — storico degli scambi
 - `data/albo-oro.json` — archivio storico
 - `data/versione.json` — versione del sito/cache
 
+Per la Coppa sono utilizzati anche:
+
+- `js/coppa-core.js` — calcolo qualificazioni e passaggio del turno condiviso tra Home e Admin;
+- `js/coppa.js` — classifiche e tabellone nella Home;
+- `js/admin-coppa.js` — editor e salvataggio Admin.
+
+**Pubblicazione:** per installare un aggiornamento preparato esternamente, si copiano su GitHub solo i file inclusi nello ZIP di aggiornamento, nelle rispettive cartelle, e si effettua un commit manuale. Una volta pubblicati, le modifiche apportate direttamente dall’Admin ai dati della Coppa vengono salvate con l’integrazione GitHub già presente, tramite token temporaneo nel browser.
+
+**Versionamento:** `data/versione.json` contiene `release` per aggiornare le risorse senza disconnettere gli utenti; il campo `v` controlla invece l’invalidazione delle sessioni e **non va cambiato** durante una normale release.
+
 A questi si aggiungono i file dedicati ad audio, configurazione, loghi e altri contenuti della lega.
+
+---
+
+## 🧪 Verifica dopo un aggiornamento Coppa
+
+1. Aprire **Admin → Coppa** e controllare i quattro quarti: due gare ciascuno, 14ª e 15ª giornata Serie A, risultati ancora vuoti se non inseriti dall’Admin.
+2. Verificare che **Semifinali** e **Finale** siano presenti e modificabili anche in assenza dei partecipanti definitivi.
+3. Inserire un risultato di prova solo nell’anteprima (senza salvare), usare **Ricalcola anteprima** e verificare che una qualificazione venga assegnata solo a confronto completo; annullare ricaricando la pagina.
+4. Quando i risultati reali sono disponibili, salvare su GitHub dall’Admin e verificare il tabellone nella Home dopo la pubblicazione.
+5. In caso di aggregato e punti fantacalcio in parità, indicare dall’Admin la vincitrice e il criterio effettivamente deciso secondo il regolamento.
 
 ---
 

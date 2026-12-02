@@ -2183,3 +2183,63 @@ a { color: inherit; }
 .hv-cup-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.hv-cup-tabs button{padding:7px 12px;border-radius:20px;border:1px solid var(--border-hairline,#405164);background:var(--bg-card-2,#192b3b);color:var(--text-primary,#fff);cursor:pointer}.hv-cup-tabs button[aria-pressed=true]{background:#235ad5;color:#fff}
 .hv-cup-table{width:100%;border-collapse:collapse;font-size:13px}.hv-cup-table th,.hv-cup-table td{padding:8px 5px;text-align:center;border-bottom:1px solid var(--border-hairline,#314251)}.hv-cup-table th:nth-child(2),.hv-cup-table td:nth-child(2){text-align:left}.hv-cup-table td:nth-child(2){overflow-wrap:anywhere}.hv-cup-row{border-bottom:1px solid var(--border-hairline,#314251);padding:9px 0;display:flex;gap:7px;justify-content:space-between;flex-wrap:wrap}.hv-cup-muted{opacity:.72;font-size:12px}.hv-cup-admin-match{padding:10px 0;border-bottom:1px solid var(--border-hairline,#314251);display:flex;align-items:center;gap:8px;flex-wrap:wrap}.hv-cup-admin-match input{width:65px;min-width:45px}.hv-cup-admin-match strong{flex:1;min-width:180px}.hv-cup-admin-match label{font-size:12px}.hv-cup-card{margin-top:10px}.hv-cup-card h4{margin:12px 0 4px}
 @media(max-width:760px){.hv-cup-grid{grid-template-columns:1fr}}
+
+/* Winter Kebab Cup — fase finale 2026/27 */
+.hv-cup-card>summary{cursor:pointer;padding:9px 0;font-weight:600;list-style-position:inside}
+.hv-cup-knockout{border-top:1px solid var(--border-hairline,#34495d);padding-top:2px}
+.hv-cup-ko-structure{display:grid;gap:18px;padding:12px 0 8px}
+.hv-cup-ko-round{min-width:0}
+.hv-cup-ko-round>h4{margin:0 0 9px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#b8d5fa}
+.hv-cup-ko-round-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px}
+.hv-cup-ko-card{min-width:0;border:1px solid #38516a;background:rgba(34,54,76,.38);border-radius:11px;padding:12px;display:grid;gap:8px}
+.hv-cup-ko-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:11px}
+.hv-cup-ko-code{font-weight:800;letter-spacing:.09em;color:#a6c2ff}
+.hv-cup-ko-qualified{color:#b4ff71;font-weight:700}
+.hv-cup-ko-pending{color:#a7bacd}
+.hv-cup-ko-teams-label{font-size:13px;font-weight:700;overflow-wrap:anywhere;line-height:1.55}
+.hv-cup-ko-teams-label span{opacity:.5}
+.hv-cup-ko-fixture{padding-top:6px;border-top:1px solid rgba(140,173,205,.18);min-width:0}
+.hv-cup-ko-game-label{font-size:11px;color:#93acc4}
+.hv-cup-ko-game-row{display:flex;justify-content:space-between;gap:8px;align-items:start;font-size:12px;line-height:1.5}
+.hv-cup-ko-game-row>span{min-width:0;overflow-wrap:anywhere}
+.hv-cup-ko-game-row strong{white-space:nowrap;color:#e5f7ff}
+.hv-cup-ko-vs{opacity:.5;font-size:10px}
+.hv-cup-ko-total{border-radius:6px;background:rgba(0,0,0,.13);padding:7px 8px;color:#d9ecff;font-size:11px}
+.hv-cup-ko-champion{padding:14px;border:1px solid #badb5f;border-radius:10px;color:#e4ffb4;font-weight:600;text-align:center}
+.hv-cup-qualified-tag{display:inline-block;margin-left:4px;padding:1px 5px;border-radius:4px;background:rgba(172,243,92,.16);color:#ccff92;font-size:9px;font-weight:700}
+#admin-coppa-panel .hv-cup-admin-overview{display:flex;flex-direction:column;gap:5px;margin:12px 0 16px;padding:12px;border:1px solid #426070;border-radius:10px;font-size:13px}
+#admin-coppa-panel .hv-cup-ko-section-title{font-size:18px;margin:22px 0 7px}
+#admin-coppa-panel .hv-cup-help{color:var(--text-muted,#b5c8d6);font-size:12px;line-height:1.55;margin:6px 0 12px}
+#admin-coppa-panel .hv-cup-ko-stage{border:1px solid var(--border-hairline,#405164);border-radius:10px;padding:11px;margin:13px 0}
+#admin-coppa-panel .hv-cup-ko-stage>summary{cursor:pointer;padding:3px 2px 8px;font-size:15px}
+#admin-coppa-panel .hv-cup-ko-admin-grid{display:grid;gap:13px;margin:8px 0}
+#admin-coppa-panel .hv-cup-ko-admin-card{background:rgba(31,49,66,.5);border:1px solid #456077;border-radius:10px;padding:14px;min-width:0}
+#admin-coppa-panel .hv-cup-ko-admin-card header{margin-bottom:9px}
+#admin-coppa-panel .hv-cup-ko-admin-card h4{font-size:14px;margin:0 0 6px;overflow-wrap:anywhere}
+#admin-coppa-panel .hv-cup-ko-admin-card header small{font-size:12px;color:#b9daf0}
+#admin-coppa-panel .hv-cup-ko-teams{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;margin:8px 0}
+#admin-coppa-panel .hv-cup-ko-label{display:block;color:#b6c7d8;font-size:12px}
+#admin-coppa-panel .hv-cup-ko-label .hv-cup-help{display:block;margin:4px 0}
+#admin-coppa-panel .hv-cup-ko-leg{border-top:1px solid #3c5269;padding-top:12px;margin-top:12px}
+#admin-coppa-panel .hv-cup-ko-leg-title{display:flex;gap:9px;justify-content:space-between;flex-wrap:wrap;margin-bottom:9px;font-size:13px}
+#admin-coppa-panel .hv-cup-ko-leg-title span{color:#b9c9dd;overflow-wrap:anywhere}
+#admin-coppa-panel .hv-cup-ko-fields{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px}
+#admin-coppa-panel .hv-cup-ko-fields label,#admin-coppa-panel .hv-cup-ko-spareggio label{font-size:11px;color:#c3d5e5;display:block;min-width:0}
+#admin-coppa-panel .hv-cup-ko-fields input,#admin-coppa-panel .hv-cup-ko-admin-card select{box-sizing:border-box;display:block;min-width:0;width:100%;max-width:100%;margin-top:5px;margin-bottom:0;background:#0e1f2c;color:#fff;border:1px solid #526982;border-radius:7px;padding:9px;font-size:13px}
+#admin-coppa-panel .hv-cup-ko-spareggio{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;margin-top:13px}
+#admin-coppa-panel select:disabled{opacity:.6;cursor:not-allowed}
+#admin-coppa-panel .hv-cup-ko-stage .hv-cup-admin-match{display:flex}
+#admin-coppa-panel #admin-coppa-anteprima{background:#233e56;color:#fff;border:1px solid #6589a0;margin-right:8px}
+#admin-coppa-panel #admin-coppa-status{min-height:1.4em}
+@media (max-width:700px){
+ .hv-cup-ko-round-grid{grid-template-columns:1fr}
+ #admin-coppa-panel .hv-cup-ko-fields{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #admin-coppa-panel .hv-cup-ko-teams,#admin-coppa-panel .hv-cup-ko-spareggio{grid-template-columns:1fr}
+ #admin-coppa-panel .hv-cup-ko-fields label:first-child{grid-column:1 / -1}
+}
+
+#admin-coppa-panel .hv-cup-admin-match{display:grid;grid-template-columns:minmax(170px,1.5fr) repeat(4,minmax(65px,1fr));align-items:start;gap:8px}
+#admin-coppa-panel .hv-cup-admin-match strong{min-width:0;font-size:13px;overflow-wrap:anywhere;align-self:center}
+#admin-coppa-panel .hv-cup-admin-match label{font-size:11px;min-width:0}
+#admin-coppa-panel .hv-cup-admin-match input{box-sizing:border-box;width:100%;min-width:0;max-width:100%;margin:5px 0 0;background:#0e1f2c;color:#fff;border:1px solid #526982;border-radius:7px;padding:8px}
+@media(max-width:700px){#admin-coppa-panel .hv-cup-admin-match{grid-template-columns:repeat(2,minmax(0,1fr))}#admin-coppa-panel .hv-cup-admin-match strong{grid-column:1/-1}}

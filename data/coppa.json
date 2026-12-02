@@ -341,9 +341,191 @@
     }
   ],
   "faseFinale": {
-    "quarti": [],
-    "semifinali": [],
-    "finale": []
+    "quarti": [
+      {
+        "id": "Q1",
+        "squadra1": "THURAMINATOR",
+        "squadra2": "RealMigrazione",
+        "gare": [
+          {
+            "giornataSerieA": 14,
+            "golCasa": null,
+            "golTrasferta": null,
+            "puntiCasa": null,
+            "puntiTrasferta": null,
+            "giocata": false
+          },
+          {
+            "giornataSerieA": 15,
+            "golCasa": null,
+            "golTrasferta": null,
+            "puntiCasa": null,
+            "puntiTrasferta": null,
+            "giocata": false
+          }
+        ],
+        "vincitriceManuale": null,
+        "criterioSpareggio": ""
+      },
+      {
+        "id": "Q2",
+        "squadra1": "The Avengers",
+        "squadra2": "Pabliti FC",
+        "gare": [
+          {
+            "giornataSerieA": 14,
+            "golCasa": null,
+            "golTrasferta": null,
+            "puntiCasa": null,
+            "puntiTrasferta": null,
+            "giocata": false
+          },
+          {
+            "giornataSerieA": 15,
+            "golCasa": null,
+            "golTrasferta": null,
+            "puntiCasa": null,
+            "puntiTrasferta": null,
+            "giocata": false
+          }
+        ],
+        "vincitriceManuale": null,
+        "criterioSpareggio": ""
+      },
+      {
+        "id": "Q3",
+        "squadra1": "Fulmicotone",
+        "squadra2": "Napoles95",
+        "gare": [
+          {
+            "giornataSerieA": 14,
+            "golCasa": null,
+            "golTrasferta": null,
+            "puntiCasa": null,
+            "puntiTrasferta": null,
+            "giocata": false
+          },
+          {
+            "giornataSerieA": 15,
+            "golCasa": null,
+            "golTrasferta": null,
+            "puntiCasa": null,
+            "puntiTrasferta": null,
+            "giocata": false
+          }
+        ],
+        "vincitriceManuale": null,
+        "criterioSpareggio": ""
+      },
+      {
+        "id": "Q4",
+        "squadra1": "ADP10",
+        "squadra2": "Genereal Madrid",
+        "gare": [
+          {
+            "giornataSerieA": 14,
+            "golCasa": null,
+            "golTrasferta": null,
+            "puntiCasa": null,
+            "puntiTrasferta": null,
+            "giocata": false
+          },
+          {
+            "giornataSerieA": 15,
+            "golCasa": null,
+            "golTrasferta": null,
+            "puntiCasa": null,
+            "puntiTrasferta": null,
+            "giocata": false
+          }
+        ],
+        "vincitriceManuale": null,
+        "criterioSpareggio": ""
+      }
+    ],
+    "semifinali": [
+      {
+        "id": "S1",
+        "da": [
+          "Q1",
+          "Q2"
+        ],
+        "squadra1": null,
+        "squadra2": null,
+        "gare": [
+          {
+            "giornataSerieA": null,
+            "golCasa": null,
+            "golTrasferta": null,
+            "puntiCasa": null,
+            "puntiTrasferta": null,
+            "giocata": false
+          },
+          {
+            "giornataSerieA": null,
+            "golCasa": null,
+            "golTrasferta": null,
+            "puntiCasa": null,
+            "puntiTrasferta": null,
+            "giocata": false
+          }
+        ],
+        "vincitriceManuale": null,
+        "criterioSpareggio": ""
+      },
+      {
+        "id": "S2",
+        "da": [
+          "Q3",
+          "Q4"
+        ],
+        "squadra1": null,
+        "squadra2": null,
+        "gare": [
+          {
+            "giornataSerieA": null,
+            "golCasa": null,
+            "golTrasferta": null,
+            "puntiCasa": null,
+            "puntiTrasferta": null,
+            "giocata": false
+          },
+          {
+            "giornataSerieA": null,
+            "golCasa": null,
+            "golTrasferta": null,
+            "puntiCasa": null,
+            "puntiTrasferta": null,
+            "giocata": false
+          }
+        ],
+        "vincitriceManuale": null,
+        "criterioSpareggio": ""
+      }
+    ],
+    "finale": [
+      {
+        "id": "F1",
+        "da": [
+          "S1",
+          "S2"
+        ],
+        "squadra1": null,
+        "squadra2": null,
+        "gare": [
+          {
+            "giornataSerieA": null,
+            "golCasa": null,
+            "golTrasferta": null,
+            "puntiCasa": null,
+            "puntiTrasferta": null,
+            "giocata": false
+          }
+        ],
+        "vincitriceManuale": null,
+        "criterioSpareggio": ""
+      }
+    ]
   },
   "regolamento": {
     "fattoreCampo": false,
