@@ -624,6 +624,84 @@
       "awayGoalsSource": "importato",
       "importMethod": "text",
       "savedAt": "2026-11-24T09:40:57.046Z"
+    },
+    {
+      "matchday": 13,
+      "homeTeamId": "sq-07",
+      "homeScore": 61.5,
+      "homeGoals": 0,
+      "homeGoalsSource": "importato",
+      "awayTeamId": "sq-06",
+      "awayScore": 83.5,
+      "awayGoals": 5,
+      "awayGoalsSource": "importato",
+      "importMethod": "text",
+      "savedAt": "2026-12-02T11:56:56.500Z"
+    },
+    {
+      "matchday": 13,
+      "homeTeamId": "sq-04",
+      "homeScore": 64.5,
+      "homeGoals": 0,
+      "homeGoalsSource": "importato",
+      "awayTeamId": "sq-12",
+      "awayScore": 69.5,
+      "awayGoals": 1,
+      "awayGoalsSource": "importato",
+      "importMethod": "text",
+      "savedAt": "2026-12-02T11:56:56.500Z"
+    },
+    {
+      "matchday": 13,
+      "homeTeamId": "sq-09",
+      "homeScore": 74.5,
+      "homeGoals": 3,
+      "homeGoalsSource": "importato",
+      "awayTeamId": "sq-05",
+      "awayScore": 80.5,
+      "awayGoals": 4,
+      "awayGoalsSource": "importato",
+      "importMethod": "text",
+      "savedAt": "2026-12-02T11:56:56.500Z"
+    },
+    {
+      "matchday": 13,
+      "homeTeamId": "sq-10",
+      "homeScore": 79,
+      "homeGoals": 4,
+      "homeGoalsSource": "importato",
+      "awayTeamId": "sq-11",
+      "awayScore": 64,
+      "awayGoals": 0,
+      "awayGoalsSource": "importato",
+      "importMethod": "text",
+      "savedAt": "2026-12-02T11:56:56.500Z"
+    },
+    {
+      "matchday": 13,
+      "homeTeamId": "sq-03",
+      "homeScore": 68,
+      "homeGoals": 1,
+      "homeGoalsSource": "importato",
+      "awayTeamId": "sq-02",
+      "awayScore": 80.5,
+      "awayGoals": 4,
+      "awayGoalsSource": "importato",
+      "importMethod": "text",
+      "savedAt": "2026-12-02T11:56:56.500Z"
+    },
+    {
+      "matchday": 13,
+      "homeTeamId": "sq-01",
+      "homeScore": 73.5,
+      "homeGoals": 2,
+      "homeGoalsSource": "importato",
+      "awayTeamId": "sq-08",
+      "awayScore": 68.5,
+      "awayGoals": 1,
+      "awayGoalsSource": "importato",
+      "importMethod": "text",
+      "savedAt": "2026-12-02T11:56:56.500Z"
     }
   ]
 }
